@@ -7,7 +7,7 @@
      pdf   - someone clicked a link to the one-pager PDF
    Scanners that don't run JavaScript send nothing at all. */
 (function () {
-  var ENDPOINT = ""; // Google Apps Script web app URL (…/exec). Empty = tracking off.
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbzXhpe_OCb76FgU3uqVVoivFTF20BPgqlWcKWXtrbenDqZWjwa4sWNe77r-HcMRdJMZ3A/exec"; // Apps Script web app in the outreach tracker Sheet. Empty = tracking off.
   var KEY = "kr_code";
   var code = null;
   try {
